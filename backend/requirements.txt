@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+google-adk
+google-genai
+google-cloud-firestore
+pydantic
+streamlit 
+requests
+pandas
